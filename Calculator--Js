@@ -1,0 +1,22 @@
+//Faulty calculator
+
+let random = Math.random();
+let a = prompt("Entered first number")
+let b = prompt("Entered second number")
+let c = prompt("Entered operation")
+
+let obj = {
+   "+": "-",
+   "*": "+",
+   "-": "/",
+   "/": "**"
+}
+
+if (random > 0.1) {
+   alert(`this result is ${eval(`${a} ${b} ${c}`)}`)
+}
+else {
+   //perform wrong calculation!
+   c = obj[c]
+   alert(`this result is ${eval(`${a} ${b} ${c}`)}`)
+}
